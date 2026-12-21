@@ -1,0 +1,48 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Same Component, Different Role: Automatic Role-Aware Circuit Discovery</title>
+<meta name="description" content="Our method learns which tokens play similar roles and which components each role needs. It can then prune a component at one position while keeping it at another.">
+<meta name="author" content="Yousaf Raza">
+<meta name="citation_title" content="Same Component, Different Role: Automatic Role-Aware Circuit Discovery">
+<meta name="citation_author" content="Raza, Yousaf">
+<meta name="citation_author" content="Haider, Muhammad Umair">
+<meta name="citation_author" content="Rizwan, Hammad">
+<meta name="citation_author" content="Sajjad, Hassan">
+<meta name="citation_author" content="Siddique, A. B.">
+<meta name="citation_publication_date" content="2026">
+<link rel="stylesheet" href="theme.css">
+</head>
+<body id="top" class="paper">
+<header>
+<a class="brand" href="index.html" aria-label="Yousaf Raza home">YR</a>
+<nav aria-label="Main"><a href="index.html#publications">← Publications</a>
+<a class="download" href="Yousaf_Raza_CV.pdf" download="Yousaf_Raza_CV.pdf" aria-label="Download CV as PDF"><svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round" stroke-linecap="round" aria-hidden="true"><path d="M12 2v13m-5-5 5 5 5-5M3 15v5h18v-5"/></svg> Download CV</a>
+</nav></header>
+<main><p class="kicker">arXiv preprint 2026 · arXiv:2612.03340</p><h1>Same Component, Different Role: Automatic Role-Aware Circuit Discovery</h1>
+    <p class="authors citation_author"><strong>Yousaf Raza</strong>, Muhammad Umair Haider, Hammad Rizwan, Hassan Sajjad, A. B. Siddique</p><div class="actions"><a href="https://arxiv.org/pdf/2612.03340">PDF <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round" stroke-linecap="round" aria-hidden="true"><path d="M5 19 19 5M5 5h14v14"/></svg></a><a href="https://arxiv.org/abs/2612.03340">arXiv <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round" stroke-linecap="round" aria-hidden="true"><path d="M5 19 19 5M5 5h14v14"/></svg></a>
+    <details><summary>BibTeX</summary><pre><code>@misc{raza2026aracd,
+  title = {{Same Component, Different Role: Automatic Role-Aware Circuit Discovery}},
+  author = {Yousaf Raza and Muhammad Umair Haider and Hammad Rizwan and Hassan Sajjad and A. B. Siddique},
+  year = {2026},
+  eprint = {2612.03340},
+  archivePrefix = {arXiv},
+  url = {https://arxiv.org/abs/2612.03340}
+}</code></pre>
+    <button type="button" aria-live="polite" hidden>Copy BibTeX</button></details></div>
+    <section><h2>Abstract</h2><p>Circuit discovery seeks sparse subcircuits that preserve a language model’s behavior on a target task. Standard node and edge pruning learn one mask per component and apply it uniformly across token positions. As a result, components needed at only a few positions must be retained throughout the prompt, limiting sparsity. Existing position/role-aware methods instead rely on predefined token roles that must be specified before circuit discovery. We introduce automated role-aware circuit discovery (ARACD), a circuit discovery method that jointly learns token roles and role-specific masks in a single optimization. A learned router assigns tokens to latent roles using only the circuit discovery objective, without role annotations or a predefined schema. Across two language models and three tasks, ARACD increases the token-weighted pruning rate over standard pruning by 9.6 percentage points for nodes and 2.8 points for edges on average, with lower KL divergence in 10 of 12 settings. It prunes more than a fixed equal-spacing baseline in 11 of 12 settings. On indirect object identification, ARACD achieves pruning rates close to those of human-defined roles without role supervision. Our results show that learned roles concentrate circuit computation at a small set of task-relevant positions and improve localization without predefined roles.</p></section></main>
+<footer><span>Yousaf Raza &nbsp;·&nbsp; University of Kentucky</span><a href="#top">Back to top ↑</a></footer>
+<script>
+document.querySelectorAll('details').forEach(box=>{
+  const btn=box.querySelector('button'), code=box.querySelector('code');
+  btn.hidden=false;
+  btn.addEventListener('click',async()=>{
+    try {await navigator.clipboard.writeText(code.textContent);btn.textContent='Copied'}
+    catch {const s=window.getSelection();s.selectAllChildren(code);btn.textContent='Selected · press Ctrl+C or ⌘C'}
+    setTimeout(()=>btn.textContent='Copy BibTeX',3500);
+  });
+});
+</script>
+</body></html>

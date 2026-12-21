@@ -1,0 +1,45 @@
+Yousaf Raza | Academic website
+
+1. Extract the ZIP, open the resulting folder, and select all the files inside.
+   Upload these files together at the top level of the repository.
+   https://github.com/yousafrazad-a11y/yousafrazad-a11y.github.io/upload/main
+   Commit to main. The index.html file should be next to cv.toml.
+
+2. Choose GitHub Actions under Settings > Pages > Build and deployment > Source.
+   https://github.com/yousafrazad-a11y/yousafrazad-a11y.github.io/settings/pages
+
+3. In the repository, open workflow.txt and click the pencil. Change its name
+   to .github/workflows/pages.yml and commit to main. Type each folder name
+   followed by / to create the path. If you prefer, click Add file > Create
+   new file, name it .github/workflows/pages.yml and paste the text from
+   workflow.txt. Use only one method. Skip this step if that workflow is
+   already installed from the original package.
+
+4. Look for Publish academic CV under Actions. When build and deploy are
+   both green, visit https://yousafrazad-a11y.github.io/
+   Your direct PDF is https://yousafrazad-a11y.github.io/Yousaf_Raza_CV.pdf
+
+Later edits
+
+- Edit cv.toml with the pencil icon. Commit to main to refresh both the
+  website and the downloadable CV. Keep the quotes around text values.
+- To add a paper, copy a [[papers]] block. Give it a unique lowercase id
+  and its own arXiv number. A blank conference field produces a preprint.
+  The website uses summary and abstract. The PDF uses finding.
+- Replace only theme.css for colors, typography, responsive layout and spacing.
+- Replace only circuit.js for the interactive research example.
+  The component mounts in #circuit and inherits palette variables from theme.css.
+  Its roles and attention heads are illustrative. ARACD learns roles from data.
+- For changes to PDF layout only, edit make_pdf.py.
+- The workflow builds a fresh site from the source files on each commit.
+  The prebuilt HTML, PDF and BibTeX files at the top of the repository are
+  an initial snapshot. The live site is updated by the workflow.
+- To preview the original snapshot offline, open index.html with the files
+  beside it. To test a new build locally, install the requirements using
+  Python 3.11 or newer and run python build.py. Open _site/index.html.
+- Optional static hosting works immediately with Deploy from a branch,
+  main, /(root). In that mode edits to cv.toml need a local rebuild or a
+  switch to the GitHub Actions setup above.
+
+The web uploader requires no folder uploads. The four typefaces are served
+locally under the included SIL Open Font License files.

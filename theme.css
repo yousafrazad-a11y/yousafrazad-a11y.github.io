@@ -1,0 +1,122 @@
+/* Website design. Edit the palette in :root. The component in circuit.js
+   inherits these colors. No account data or publication content lives here. */
+@font-face{font-family:DM;src:url('DMSans_400Regular.ttf');font-weight:400;font-display:swap}
+@font-face{font-family:DM;src:url('DMSans_700Bold.ttf');font-weight:700;font-display:swap}
+@font-face{font-family:Lora;src:url('Lora_400Regular.ttf');font-weight:400;font-display:swap}
+@font-face{font-family:Lora;src:url('Lora_700Bold.ttf');font-weight:700;font-display:swap}
+:root{--ink:#132947;--blue:#134fa1;--body:#31435d;--quiet:#526379;--line:#d3dae1;--paper:#fcfbf8;--accent:#bc501f;--teal:#08796e;--tint:#f2f6fb;--serif:Lora,Georgia,serif}
+*{box-sizing:border-box}
+html{scroll-padding:22px}
+body{margin:0;background:var(--paper);color:var(--ink);font:17px/1.6 DM,Arial,sans-serif;-webkit-font-smoothing:antialiased}
+main,header,footer{width:min(calc(100% - 96px),1112px);margin:auto}
+a{color:var(--blue);text-decoration:none;text-underline-offset:.2em}
+a:hover,summary:hover,button:hover{text-decoration:underline}
+:focus-visible{outline:3px solid #ae481d;outline-offset:4px}
+h1,h2,h3,p{margin:0}
+header,nav,.contacts,.actions,.brand,footer,.download,.contacts a,.actions a{display:flex;align-items:center}
+header,footer{justify-content:space-between}
+header{min-height:86px;border-bottom:1px solid var(--line)}
+.brand{font:700 32px/1 var(--serif);letter-spacing:-.085em;color:var(--ink);padding-right:5px}
+.brand:after{content:'';width:6px;height:6px;border-radius:99px;background:var(--accent);margin:15px 0 0 4px}
+.brand:hover{text-decoration:none}
+nav{gap:31px;font-size:15px}
+nav>a{color:var(--body)}
+.download{padding:11px 18px;line-height:21px;gap:10px;border-radius:6px;background:var(--blue);color:white;font-weight:700}
+.download:hover{background:var(--ink);text-decoration:none}
+.icon{height:1.12em;width:1.12em;flex:none}
+.hero{display:grid;grid-template-columns:minmax(0,1.04fr) minmax(0,1fr);gap:54px;align-items:center;padding:56px 0 60px}
+#circuit{min-width:0}
+.identity{min-width:0}
+h1{font:400 clamp(58px,6.4vw,83px)/1.08 var(--serif);letter-spacing:-.056em}
+.role{margin-top:16px;font-size:19px;color:var(--ink);letter-spacing:-.015em}
+.role a{font-weight:700}
+.bio{margin-top:22px;font-size:18px;line-height:1.65;max-width:506px;color:var(--body)}
+.contacts,.actions{flex-wrap:wrap;gap:10px 23px;font-weight:700;font-size:15px}
+.contacts{margin-top:25px}
+.contacts a,.actions a{gap:7px}
+section{border-top:1px solid var(--line);padding:36px 0 42px}
+h2{font:400 33px/1.22 var(--serif);letter-spacing:-.04em;margin-bottom:29px}
+article,.entry{display:grid;grid-template-columns:195px minmax(0,1fr);gap:22px}
+article+article{border-top:1px solid var(--line);margin-top:32px;padding-top:33px}
+.venue,.dates,.kicker{font-weight:700;font-size:15px;line-height:1.5;color:var(--blue);padding-top:3px}
+.track{font:400 14px/1.5 DM,sans-serif;margin-top:4px;color:var(--quiet);max-width:158px}
+h3{font-size:22px;line-height:1.33;letter-spacing:-.025em;text-wrap:pretty}
+h3 a{color:var(--ink)}
+h3 a:hover{color:var(--blue)}
+.authors,.detail{font-size:16px;color:var(--quiet);margin-top:7px}
+.authors strong{color:var(--ink)}
+.summary{color:var(--body);margin-top:12px;max-width:47em}
+.actions{margin-top:13px;gap:8px 22px}
+.actions .icon{width:.85em;height:.85em}
+details{min-width:0}
+summary,button{cursor:pointer;color:var(--blue);font:inherit}
+summary{list-style:none}
+summary::-webkit-details-marker{display:none}
+summary:after{content:"+";padding-left:6px}
+details[open] summary:after{content:"−"}
+.actions:has(details[open]){align-items:baseline}
+details[open]{flex-basis:100%}
+pre{padding:18px;background:#eff2f6;color:var(--ink);font:400 14px/1.55 ui-monospace,monospace;white-space:pre-wrap;overflow-wrap:anywhere;border-radius:4px}
+button{border:0;background:transparent;padding:0}
+.entry+.entry{margin-top:26px}
+.entry h3{font-size:20px}
+.entry .org{color:var(--body);margin-top:5px}
+.entry .detail{margin-top:1px}
+footer{border-top:1px solid var(--line);padding:24px 0 38px;color:var(--quiet);font-size:14px;gap:15px;flex-wrap:wrap}
+.paper main{max-width:800px;margin:64px auto 75px}
+.paper h1{font:400 clamp(30px,4vw,46px)/1.2 var(--serif);letter-spacing:-.04em;margin:14px 0 20px}
+.paper .authors{font-size:19px;color:var(--ink)}
+.paper .actions{margin:22px 0 38px}
+.paper h2{font-size:26px;margin-bottom:15px}
+.paper section{font-size:18px;color:var(--body);line-height:1.75;padding-bottom:0}
+@media(max-width:1060px){
+  .hero{grid-template-columns:minmax(0,1fr) minmax(0,1.05fr);gap:24px}
+  .role,.bio{font-size:17px}
+  main,header,footer{width:calc(100% - 64px)}
+  article,.entry{grid-template-columns:150px minmax(0,1fr)}
+  .contacts{gap:10px 16px;font-size:14px}
+}
+@media(min-width:831px) and (max-width:976px){.contacts a:first-child{flex-basis:100%}}
+@media(max-width:830px){
+  main,header,footer{width:calc(100% - 44px)}
+  header{min-height:72px}
+  .brand{font-size:26px}
+  nav{gap:18px;font-size:14px}
+  .download{padding:9px 13px;gap:7px}
+  .hero{display:block;padding:40px 0 36px;position:relative}
+  h1{font-size:clamp(44px,11vw,67px)}
+  #circuit{max-width:535px;margin:34px 0 0;}
+  .role{margin-top:13px;max-width:510px}
+  .bio{margin-top:19px;max-width:100%}
+  .contacts{margin-top:20px}
+  section{padding:32px 0}
+  h2{font-size:29px;margin-bottom:24px}
+  article,.entry{display:block}
+  .dates,.venue{margin-bottom:7px;font-size:14px;padding:0}
+  .track{display:inline;margin-left:9px}
+  h3,.entry h3{font-size:20px}
+  .authors,.summary,.entry .org,.entry .detail{font-size:16px}
+  .actions{gap:9px 18px}
+  .paper main{margin:42px auto 50px}
+}
+@media(max-width:540px){
+  .nav-mid{display:none}
+  .contacts a:first-child{flex-basis:100%}
+  .download{font-size:13px;padding:8px 11px}
+  nav{gap:15px}
+  .contacts{column-gap:15px}
+}
+@media(max-width:354px){nav>a:not(.download){display:none}}
+@media print{
+  body{background:white;color:black;font-size:11pt}
+  main{width:auto}
+  header,footer,.actions,#circuit{display:none}
+  .hero{display:block;padding:0 0 15pt}
+  .role,.bio,.summary,.authors,.entry .org,.detail,.venue,.dates{font-size:11pt;margin-top:3pt}
+  h1{font-size:30pt}
+  section{padding:12pt 0}
+  h2{font-size:18pt;margin-bottom:10pt}
+  h3,.entry h3{font-size:12pt}
+  article,.entry{break-inside:avoid;display:block}
+  article+article,.entry+.entry{border:0;margin-top:12pt;padding-top:0}
+}

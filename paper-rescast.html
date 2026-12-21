@@ -1,0 +1,48 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>RESCAST-100K: A Comprehensive Dataset for Cross-Domain Residential Load and Indoor Temperature Forecasting</title>
+<meta name="description" content="We built a benchmark to test whether models trained on one group of homes can forecast energy use and indoor temperature in homes with different climates and heating systems.">
+<meta name="author" content="Yousaf Raza">
+<meta name="citation_title" content="RESCAST-100K: A Comprehensive Dataset for Cross-Domain Residential Load and Indoor Temperature Forecasting">
+<meta name="citation_author" content="Dhruva, Jainam">
+<meta name="citation_author" content="Raza, Yousaf">
+<meta name="citation_author" content="Siddique, A. B.">
+<meta name="citation_author" content="Silvestri, Simone">
+<meta name="citation_publication_date" content="2026">
+<meta name="citation_conference_title" content="Advances in Neural Information Processing Systems">
+<link rel="stylesheet" href="theme.css">
+</head>
+<body id="top" class="paper">
+<header>
+<a class="brand" href="index.html" aria-label="Yousaf Raza home">YR</a>
+<nav aria-label="Main"><a href="index.html#publications">← Publications</a>
+<a class="download" href="Yousaf_Raza_CV.pdf" download="Yousaf_Raza_CV.pdf" aria-label="Download CV as PDF"><svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round" stroke-linecap="round" aria-hidden="true"><path d="M12 2v13m-5-5 5 5 5-5M3 15v5h18v-5"/></svg> Download CV</a>
+</nav></header>
+<main><p class="kicker">NeurIPS 2026 · Evaluations &amp; Datasets Track · arXiv:2606.02852</p><h1>RESCAST-100K: A Comprehensive Dataset for Cross-Domain Residential Load and Indoor Temperature Forecasting</h1>
+    <p class="authors citation_author">Jainam Dhruva, <strong>Yousaf Raza</strong>, A. B. Siddique, Simone Silvestri</p><div class="actions"><a href="https://arxiv.org/pdf/2606.02852">PDF <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round" stroke-linecap="round" aria-hidden="true"><path d="M5 19 19 5M5 5h14v14"/></svg></a><a href="https://arxiv.org/abs/2606.02852">arXiv <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round" stroke-linecap="round" aria-hidden="true"><path d="M5 19 19 5M5 5h14v14"/></svg></a><a href="https://github.com/jdhruva03/RESCAST-100K">Code <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round" stroke-linecap="round" aria-hidden="true"><path d="M5 19 19 5M5 5h14v14"/></svg></a><a href="https://huggingface.co/datasets/Jainam03/RESCAST-100k">Dataset <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round" stroke-linecap="round" aria-hidden="true"><path d="M5 19 19 5M5 5h14v14"/></svg></a>
+    <details><summary>BibTeX</summary><pre><code>@inproceedings{dhruva2026rescast,
+  title = {{RESCAST-100K: A Comprehensive Dataset for Cross-Domain Residential Load and Indoor Temperature Forecasting}},
+  author = {Jainam Dhruva and Yousaf Raza and A. B. Siddique and Simone Silvestri},
+  year = {2026},
+  booktitle = {Advances in Neural Information Processing Systems},
+  note = {Evaluations \&amp; Datasets Track},
+  url = {https://arxiv.org/abs/2606.02852}
+}</code></pre>
+    <button type="button" aria-live="polite" hidden>Copy BibTeX</button></details></div>
+    <section><h2>Research summary</h2><p>A model trained to forecast energy use in one climate may struggle in another. RESCAST-100K lets researchers define what changes between training and evaluation, including geography, climate zone, wall construction and heating equipment. The benchmark records household energy use, HVAC load, and indoor temperature every 15 minutes. It pairs simulations of approximately 100,000 U.S. homes with weather data and building characteristics. Five real-world datasets use the same format, allowing researchers to test whether models trained on simulations generalize to measured conditions.</p></section></main>
+<footer><span>Yousaf Raza &nbsp;·&nbsp; University of Kentucky</span><a href="#top">Back to top ↑</a></footer>
+<script>
+document.querySelectorAll('details').forEach(box=>{
+  const btn=box.querySelector('button'), code=box.querySelector('code');
+  btn.hidden=false;
+  btn.addEventListener('click',async()=>{
+    try {await navigator.clipboard.writeText(code.textContent);btn.textContent='Copied'}
+    catch {const s=window.getSelection();s.selectAllChildren(code);btn.textContent='Selected · press Ctrl+C or ⌘C'}
+    setTimeout(()=>btn.textContent='Copy BibTeX',3500);
+  });
+});
+</script>
+</body></html>
